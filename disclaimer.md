@@ -1,0 +1,1 @@
+Facts-only. No investment advice. Information is taken from official HDFC Mutual Fund, SEBI and AMFI pages and may be out of date. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.

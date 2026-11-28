@@ -1,0 +1,19 @@
+id,url,title,doc_type,scheme,plan,publisher,status
+1,https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct,HDFC Large Cap Fund - Direct Plan,SchemePage,Large Cap,Direct,HDFC MF,saved
+2,https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/regular,HDFC Large Cap Fund - Regular Plan,SchemePage,Large Cap,Regular,HDFC MF,saved
+3,https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct,HDFC Flexi Cap Fund - Direct Plan,SchemePage,Flexi Cap,Direct,HDFC MF,saved
+5,https://hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct,HDFC ELSS Tax Saver - Direct Plan,SchemePage,ELSS Tax Saver,Direct,HDFC MF,saved
+7,https://www.hdfcfund.com/services/consolidated-account-statement,HDFC MF - Download Account Statement,Education,General,n/a,HDFC MF,saved
+12,https://www.sebi.gov.in/sebi_data/attachdocs/oct-2020/1602580413614.pdf,SEBI circular - Risk-o-meter,Regulator,General,n/a,SEBI,downloaded
+13,https://www.amfiindia.com/uploads/AMFI_Understanding_Mutual_Funds_IAP_Booklet_Final_Website_version_860a5b77aa.pdf,AMFI - Understanding Mutual Funds,Education,General,n/a,AMFI,downloaded
+14,https://www.amfiindia.com/ter-of-mf-schemes,AMFI - TER of MF schemes,Disclosure,General,n/a,AMFI,downloaded
+21,https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=A4rOvjwq.l0iamXUgEUFdNgqM..AgT1h,HDFC Large Cap Fund SID (25 Nov 2026),SID,Large Cap,All,HDFC MF,pdf
+22,https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=YAhAMZf.whs5g9ZG4tSN0BKD30VBT35L,HDFC Large Cap Fund KIM (25 Nov 2026),KIM,Large Cap,All,HDFC MF,pdf
+23,https://files.hdfcfund.com/s3fs-public/Others/2026-11/Fund%20Facts%20-%20HDFC%20Large%20Cap%20Fund.pdf?VersionId=7K6xqRQTU5GR667hUSvgZgQjQQK8o_vY,HDFC Large Cap Fund - Fund Facts,FundFacts,Large Cap,All,HDFC MF,pdf
+24,https://files.hdfcfund.com/s3fs-public/Others/2026-11/Leaflet%20-%20HDFC%20Large%20Cap%20Fund%20-%20October%202026%20%281%29.pdf?VersionId=XUhdUJ2SPWNU92D7JKrI7DMcmuVfNiH1,HDFC Large Cap Fund Leaflet (Oct 2026),Leaflet,Large Cap,All,HDFC MF,pdf
+25,https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=fX5XUd97eFL6CnzPA7uC6bkCsQxRxMYU,HDFC Flexi Cap Fund SID (25 Nov 2026),SID,Flexi Cap,All,HDFC MF,pdf
+26,https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Q0ee9M9KpZPd1h8XTzMszDYXogZwRGoe,HDFC Flexi Cap Fund KIM (25 Nov 2026),KIM,Flexi Cap,All,HDFC MF,pdf
+27,https://files.hdfcfund.com/s3fs-public/Others/2026-11/Leaflet%20-%20HDFC%20Flexi%20Cap%20Fund%20%28As%20on%2030th%20Sep%202026%29.pdf?VersionId=ih5jKXwZSUnkQvMGSgGZ1b6bAqhzpK.P,HDFC Flexi Cap Fund Leaflet (30 Sep 2026),Leaflet,Flexi Cap,All,HDFC MF,pdf
+28,https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=6x44odQQXE1iqKM4n3HKyrS1ZMVNVbqi,HDFC ELSS Tax Saver Fund SID (25 Nov 2026),SID,ELSS Tax Saver,All,HDFC MF,pdf
+29,https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x,HDFC ELSS Tax Saver Fund KIM (25 Nov 2026),KIM,ELSS Tax Saver,All,HDFC MF,pdf
+30,https://files.hdfcfund.com/s3fs-public/Others/2026-11/Fund%20Facts%20-%20HDFC%20ELSS%20-%20Tax%20Saver%20Fund.pdf?VersionId=zLy6ijxB8xRkqwoPOSasidGFlKWH8YJw,HDFC ELSS Tax Saver Fund - Fund Facts,FundFacts,ELSS Tax Saver,All,HDFC MF,pdf

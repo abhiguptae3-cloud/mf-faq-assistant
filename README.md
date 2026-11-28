@@ -1,3 +1,7 @@
+**Live app:** https://abhiguptae3-cloud-mf-faq-assistant-app-jdx4la.streamlit.app
+
+**Source code:** https://github.com/abhiguptae3-cloud/mf-faq-assistant
+
 # Mutual Fund FAQ Assistant (facts-only)
 
 A small RAG chatbot that answers factual questions about three HDFC Mutual Fund schemes using only official public sources. It gives one source link per answer and refuses investment advice.
